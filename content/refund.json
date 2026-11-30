@@ -1,0 +1,46 @@
+{
+  "title": "人声分离退款政策｜订阅扣款与退款申请",
+  "description": "查看人声分离退款政策，了解哪些扣款或付费任务问题可以申请核查，以及申请时要提供哪些订单资料。",
+  "h1": "人声分离退款政策",
+  "heroText": "取消续订针对下一次扣款。若要退回已支付的费用，请另行提出退款申请。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "billing-review",
+      "title": "何时申请核查",
+      "body": "遇到重复扣款、付款后订阅未开通，或付费任务卡在同一处理进度且未返回音轨，可以申请核查。适用法律赋予你的退款权利不受本政策限制。"
+    },
+    {
+      "id": "refund-request",
+      "title": "申请所需资料",
+      "body": "请通过[联系表单](/contact/)提供订单号、扣款日期、金额、购买所用账户及申请原因。请勿发送密码、验证码或完整银行卡号。"
+    },
+    {
+      "id": "purchase-terms",
+      "title": "核对购买约定",
+      "body": "如不确定账单对应哪个方案，可对照[订阅方案与计费周期](/pricing/)；音频使用与付费文件传输的约定见[服务条款](/terms/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "人声分离",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "退款政策",
+            "item": "https://site.example/refund/"
+          }
+        ]
+      }
+    ]
+  }
+}

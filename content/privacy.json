@@ -1,0 +1,46 @@
+{
+  "title": "人声分离隐私说明｜音频与个人信息",
+  "description": "了解免费处理和云端处理时音频的去向，以及订阅、留言和个人信息请求涉及的数据。",
+  "h1": "隐私说明",
+  "heroText": "在选择处理方式前，先看歌曲会发到哪里、何时会用到你的账号或联系信息。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "audio",
+      "title": "音频去向",
+      "body": "免费分离在你设备上的浏览器内运行。使用云端处理时，歌曲文件会发送到本站服务器。"
+    },
+    {
+      "id": "account-and-messages",
+      "title": "订阅与留言",
+      "body": "账号用于识别订阅；订单和用量信息用于确认支付状态及可用额度。本站用你在表单中留下的内容和邮箱处理及回复留言。"
+    },
+    {
+      "id": "privacy-requests",
+      "title": "个人信息请求",
+      "body": "如需查阅、更正或申请删除与自己有关的个人信息，可通过[联系表单提交请求](/contact/)；涉及订阅的权责见[服务条款](/terms/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "人声分离",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "隐私说明",
+            "item": "https://site.example/privacy/"
+          }
+        ]
+      }
+    ]
+  }
+}

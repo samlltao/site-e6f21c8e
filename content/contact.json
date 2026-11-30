@@ -1,0 +1,59 @@
+{
+  "title": "人声分离帮助｜联系与留言",
+  "description": "通过表单联系站主，反馈分离结果、提出功能建议，或咨询账单和个人信息。",
+  "h1": "联系与帮助",
+  "heroText": "用本页表单留言，并留下能接收回复的邮箱。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "留言写什么",
+      "body": "",
+      "items": [
+        {
+          "title": "分离结果有问题",
+          "body": "说明文件格式和时长、使用的浏览器，以及实际听到什么、原本期待什么。若伴奏还能听见歌声，可注明发生在哪一秒。"
+        },
+        {
+          "title": "希望增加功能",
+          "body": "写下分轨后打算做什么，以及哪一步卡住了。"
+        },
+        {
+          "title": "扣款或订阅问题",
+          "body": "请附上订单号。若需核对账单，请写明扣款日期和金额。申请退款前可先查[退款申请条件](/refund/)。"
+        },
+        {
+          "title": "个人信息请求",
+          "body": "写明涉及哪次处理或哪项个人信息，以及希望本站采取的操作，详见[隐私说明](/privacy/)。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "留言前核对",
+      "body": "请勿在留言里放入整首歌曲、密码或完整银行卡号。本站无法替你取得歌曲使用授权。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "人声分离",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "联系",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

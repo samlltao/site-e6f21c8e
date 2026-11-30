@@ -1,0 +1,984 @@
+{
+  "title": "人声分离｜在线试听并保存人声和伴奏",
+  "description": "选择一首歌曲，在设备上分离出人声和伴奏，分别试听和保存完整音轨。本机免费使用，无需登录，不上传歌曲。",
+  "brandName": "人声分离",
+  "domain": "site-e6f21c8e.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "人声分离｜免费试听并保存人声和伴奏",
+    "description": "人声分离在浏览器里免费处理整首歌，无需登录。人声和伴奏可分别试听，各自保存为完整音频。",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "人声分离",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "b9971967ad19e957ba8e259ce92665f2b73fed070f1bf85ed7fe941201af974b",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:25fba219e1dd7ffe08f71b6d1a89a3c4d9823bdfb8e110311de9e0edc5ebe455",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "人声分离价格｜本机免费与云端订阅",
+    "description": "查看人声分离价格，比较本机免费、练唱版和长曲版，了解月付、年付和首月优惠。",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "定价",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "23a5928f993c893c3567cfed4822797aed6e91947b82774da795473d9c9d4a87",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:3829e02dfb6a56c5b2f361c4da7250cbcbe22dc31e7d1220a9fa9678d5df2a81",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "关于人声分离｜处理方法与对齐样例",
+    "description": "了解歌曲怎样分成人声和伴奏、两条音轨如何对齐，以及谁运营人声分离。",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "关于",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b413171541c501f48e20e1d281ee1c711d79515f94a85affc5f25fc65775c12c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:abdad92ca3a0e9a933009d7378c2482c2eeee117408781678cdaea22ada3a081",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "人声分离帮助｜联系与留言",
+    "description": "通过表单联系站主，反馈分离结果、提出功能建议，或咨询账单和个人信息。",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "联系",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d93b4775ce56e6b15a65315489bd868fc9bc8d8463c711e6d540729ed1c1db9a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:0e0205dd7d2fb6291a89e53dc9984d760fe968dd9d07af9a748c0c74117d6b7a",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "人声分离隐私说明｜音频与个人信息",
+    "description": "了解免费处理和云端处理时音频的去向，以及订阅、留言和个人信息请求涉及的数据。",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "隐私说明",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5c0f0a2a2ddcf8000620ee3d70bd8dd9834f4172615450a1b569f93d512f634a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:e5f171349284aed64d88d4f0d31e104e305223cc94cea83586ef457d29611c17",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "人声分离服务条款｜音频使用与订阅",
+    "description": "查看人声分离服务条款，了解处理歌曲需要哪些权限、付费文件发往哪里，以及购买前要核对什么。",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "服务条款",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5e512126f63bf4b4a937952c635cdc2928d523112dc3237b0465d211409d1b15",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1096358cf33c348e220a993d61831a57ad35a3b469b169d64a8699829ee86867",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "人声分离退款政策｜订阅扣款与退款申请",
+    "description": "查看人声分离退款政策，了解哪些扣款或付费任务问题可以申请核查，以及申请时要提供哪些订单资料。",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "退款政策",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "0455ad096eaf1a2fc5d70413121931fde2dc425987c927dc533a098956d41b61",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d60a0b6ac06fc0b48346f717819b0addf31a45cdbae308eb587b3523b56348f3",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-30"
+  }
+],
+  "nav": [
+  {
+    "label": "人声分离",
+    "href": "/"
+  },
+  {
+    "label": "定价",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#e8f3ee",
+  "surface": "#ffffff",
+  "text": "#103a3a",
+  "accent": "#952742",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "首屏工具卡承载全流程，内页按任务转为说明、价格比较或联系表单。",
+  "navigationModel": "左侧标记和名称直接回首页；定价、关于、联系成组，首页不复制主动作。",
+  "heroComposition": "标题和一句说明与右侧工具卡同屏，工具卡内的双轨结果承担主视觉。",
+  "radiusFamily": "工具面板 20px，内部轨道 12px，控件 10px，外圆角始终大于内圆角。",
+  "buttonGeometry": "平面实心主按钮高 48px，白底有边框的次按钮至少 44px；下划线次要链接至少 24px，保存链接至少 44px。",
+  "surfaceTreatment": "用浅青色与白色的明度差建立层次，不给静止面板阴影。",
+  "backgroundTexture": "不使用纹理，视觉材料只来自成对波形、播放头和真实阶段进度。",
+  "dataDisplay": "两条等长轨道共用时间尺度和播放位置；播放线只绘在波形内部，窄屏换行时保持同一横向位置。格式、时长和阶段紧贴对应输入。",
+  "iconLanguage": "用圆角几何线条表达播放、暂停、下载和阶段完成，线宽统一，不使用音乐器材图标",
+  "sectionSequence": [
+    "tool",
+    "outputs",
+    "processing",
+    "limits",
+    "listening",
+    "cloud",
+    "support"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "播放头沿两条轨道同步移动",
+    "阶段进度只随真实处理事件前进",
+    "结果轨道短距离淡入且尊重减少动态"
+  ],
+  "typeScale": 1.32,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#e8f3ee",
+    "surface": "#ffffff",
+    "text": "#103a3a",
+    "accent": "#952742",
+    "secondary": "#176956",
+    "gradient": {
+      "angle": 180,
+      "from": "#dedbd9",
+      "to": "#cfb6ba"
+    },
+    "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
+    "headingFont": "'Noto Serif SC','Songti SC','STSong',serif"
+  },
+  "variantDefaults": {
+    "hero": "短标题、单句说明、一个动作，禁止装饰性徽章"
+  },
+  "aestheticDirection": "校准线上的双轨",
+  "customDialect": {
+    "space": {
+      "related": 0.85,
+      "group": 1,
+      "section": 1.25
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.65,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "把歌声和伴奏分开",
+    "lede": "选择一首歌，得到可试听、可保存的人声和伴奏。"
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "variant": "左侧标记及站名回首页，定价、关于、联系成组；不另放开始动作"
+      },
+      {
+        "type": "stack",
+        "variant": "首屏深青连续底色，下方接浅青阅读区",
+        "children": [
+          {
+            "type": "row",
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "只放冻结标题及导语，首屏不开第二条路径",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "选歌、分离、阶段与结果都在白色卡内；分离这首歌是唯一强调色主动作；结果共用时间轴，各轨有保存。",
+                    "capability": "vocal-separation",
+                    "motion": "真实阶段推动进度；结果短距淡入，减少动态时直接出现"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "stack",
+        "variant": "冻稿顺序完整呈现，方法链接移到工具下，不复制主动作",
+        "children": [
+          {
+            "type": "prose",
+            "source": "outputs"
+          },
+          {
+            "type": "steps",
+            "source": "processing"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "prose",
+            "source": "listening"
+          },
+          {
+            "type": "prose",
+            "source": "cloud"
+          },
+          {
+            "type": "prose",
+            "source": "support"
+          },
+          {
+            "type": "faq"
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "variant": "三档同时比较，账期切换与各档当前实扣相邻",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "source": "method"
+        },
+        {
+          "type": "media",
+          "variant": "用页面代码绘制共享刻度的对齐示意，配完整冻结文案",
+          "source": "alignment-example"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "message-details"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "audio"
+        },
+        {
+          "type": "prose",
+          "source": "account-and-messages"
+        },
+        {
+          "type": "prose",
+          "source": "privacy-requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "song-rights"
+        },
+        {
+          "type": "prose",
+          "source": "cloud-processing"
+        },
+        {
+          "type": "prose",
+          "source": "subscription"
+        },
+        {
+          "type": "prose",
+          "source": "rights-requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "billing-review"
+        },
+        {
+          "type": "prose",
+          "source": "refund-request"
+        },
+        {
+          "type": "prose",
+          "source": "purchase-terms"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "左侧标记及站名回首页，定价、关于、联系成组；不另放开始动作"
+        },
+        {
+          "type": "stack",
+          "variant": "首屏深青连续底色，下方接浅青阅读区",
+          "children": [
+            {
+              "type": "row",
+              "collapse": "stack",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 5,
+                  "children": [
+                    {
+                      "type": "hero",
+                      "variant": "只放冻结标题及导语，首屏不开第二条路径",
+                      "emphasis": "lead"
+                    }
+                  ]
+                },
+                {
+                  "type": "group",
+                  "span": 7,
+                  "children": [
+                    {
+                      "type": "tool",
+                      "variant": "选歌、分离、阶段与结果都在白色卡内；分离这首歌是唯一强调色主动作；结果共用时间轴，各轨有保存。",
+                      "capability": "vocal-separation",
+                      "motion": "真实阶段推动进度；结果短距淡入，减少动态时直接出现"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stack",
+          "variant": "冻稿顺序完整呈现，方法链接移到工具下，不复制主动作",
+          "children": [
+            {
+              "type": "prose",
+              "source": "outputs"
+            },
+            {
+              "type": "steps",
+              "source": "processing"
+            },
+            {
+              "type": "prose",
+              "source": "limits"
+            },
+            {
+              "type": "prose",
+              "source": "listening"
+            },
+            {
+              "type": "prose",
+              "source": "cloud"
+            },
+            {
+              "type": "prose",
+              "source": "support"
+            },
+            {
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "vocal-separation",
+    "title": "人声和伴奏分轨",
+    "jtbd": "选择本机可解码的歌曲文件（如 MP3、WAV）后，在浏览器内将整首歌曲分离为等长、对齐的人声音轨和去人声伴奏音轨，并提供两轨各自的试听和完整 WAV 下载。",
+    "inputs": [
+      {
+        "id": "song",
+        "kind": "file",
+        "label": "歌曲文件",
+        "help": "试听状态绑定于 [data-track=voice] 与 [data-track=backing]，只有实际播放开始或停止才更新 data-state。",
+        "required": true,
+        "typical": {
+          "kind": "song",
+          "profile": "完整的 3–5 分钟歌曲，含明确人声与伴奏，MP3 或 WAV"
+        }
+      }
+    ],
+    "output": {
+      "label": "人声与伴奏音轨",
+      "description": "两个与原始解码帧数相同的 WAV，从同一零点可试听和保存。结果 [data-tool-output][data-state=success]，每轨 [data-track=voice] 或 [data-track=backing] 的 data-state 随实际音频播放为 playing 或 paused，按钮可访问名随之切换。"
+    },
+    "acceptance": [
+      {
+        "id": "song-file-success",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-tool-output]",
+            "attr": "data-state",
+            "value": "success",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "click",
+            "target": "播放人声"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-track=voice]",
+            "attr": "data-state",
+            "value": "playing",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "click",
+            "target": "暂停人声"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-track=voice]",
+            "attr": "data-state",
+            "value": "paused",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "click",
+            "target": "播放伴奏"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-track=backing]",
+            "attr": "data-state",
+            "value": "playing",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "click",
+            "target": "暂停伴奏"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-track=backing]",
+            "attr": "data-state",
+            "value": "paused",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "download",
+            "target": "下载人声 WAV",
+            "type": "wav",
+            "minSeconds": 4
+          },
+          {
+            "do": "download",
+            "target": "下载伴奏 WAV",
+            "type": "wav",
+            "minSeconds": 4
+          }
+        ],
+        "files": {
+          "song": {
+            "name": "shipsite-test-music.wav",
+            "mimeType": "audio/wav",
+            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+          }
+        },
+        "steps": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "song-file-error",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "无法读取"
+          }
+        ],
+        "files": {
+          "song": {
+            "name": "not-a-song.txt",
+            "mimeType": "text/plain",
+            "base64": "bm90IGF1ZGlv"
+          }
+        },
+        "expectedState": "error",
+        "steps": [
+          "s1"
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "免费档由设备的浏览器读取并处理歌曲。首次模型下载前显示实际大小。清除作业或离页释放临时资源。付费云端分钟提交到本站服务器，属于另一条路径。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["选择本机可解码的歌曲文件（如 MP3、WAV）后，在浏览器内将整首歌曲分离为等长、对齐的人声音轨和去人声伴奏音轨，并提供两轨各自的试听和完整 WAV 下载。"],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "6d86ea75966f7c702f786622d600cac4ccc1c79fa0096b81247d8a2e34e564d2",
+  "assetPlan": [
+  {
+    "path": "/images/listening-room.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "hero subject",
+    "source": "https://images.pexels.com/photos/8132785/pexels-photo-8132785.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/male-singer-in-a-recording-studio-8132785/",
+    "license": "pexels-license",
+    "attribution": "Anna Pou via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "首屏工具之后低位横裁，保留手与耳罩；物化后依实际画面校正替代文字。"
+  },
+  {
+    "path": "/images/rehearsal-output.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/5650949/pexels-photo-5650949.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-woman-in-black-shirt-singing-5650949/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "outputs",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "输出说明旁横向中景，保留嘴与麦克风的位置。"
+  },
+  {
+    "path": "/images/track-listening.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/11824855/pexels-photo-11824855.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/a-person-using-a-zoom-h6-portable-recorder-11824855/",
+    "license": "pexels-license",
+    "attribution": "Vladislav Šmigelski via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "listening",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "试听建议旁竖裁，保留手与录音机，去掉无关背景。"
+  },
+  {
+    "path": "/images/file-check.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/5077069/pexels-photo-5077069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/person-using-spotify-on-an-iphone-5077069/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "limits",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "窄幅近景保留手机与手势；若画面看不出选歌，改为所见细节，不加推断。"
+  },
+  {
+    "path": "/images/weekly-rehearsal.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/5650953/pexels-photo-5650953.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/music-band-performing-a-song-5650953/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/pricing/",
+    "sectionId": "faq",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "放在方案与比较表之后，横裁保留手势与歌唱动作，不给照片叠价格。"
+  },
+  {
+    "path": "/images/recording-listenback.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/5650531/pexels-photo-5650531.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-of-headphones-hanging-on-a-metal-wall-5650531/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/about/",
+    "sectionId": "scope",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "放在对齐示意之后做安静的半身侧切，不与方法图共用图注。"
+  },
+  {
+    "path": "/images/rehearsal-notes.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "section media",
+    "source": "https://images.pexels.com/photos/8520127/pexels-photo-8520127.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/a-person-holding-a-pencil-8520127/",
+    "license": "pexels-license",
+    "attribution": "Yan Krukau via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/contact/",
+    "sectionId": "message-details",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "置于表单之后的留言提示旁，保留书写的手与本子，不展示可读个人信息。"
+  }
+],
+  "recipeCss": ":root{--background:#E8F3EE;--surface:#FFFFFF;--field:#103A3A;--surface-deep:#D5E8E0;--text:#103A3A;--muted:#42615F;--accent:#952742;--accent-ink:#FFFFFF;--secondary:#176956;--line:#53786F;--space-related:8px;--space-group:24px;--space-section:64px;--radius-panel:20px;--radius-control:10px;--container:1200px;--display-size:clamp(36px,4.7vw,68px)}*{box-sizing:border-box}html,body{background:var(--background);color:var(--text);font:16px/1.75 'Noto Sans SC','PingFang SC',sans-serif;margin:0}h1,h2,h3{font-family:'Noto Serif SC','Songti SC',serif;font-weight:600;line-height:1.15;text-wrap:balance}h1{font-size:var(--display-size)}h2{font-size:32px}h3{font-size:22px}.container{max-width:var(--container);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}.reading{max-width:36em;margin-inline:auto}p,li,figcaption{text-wrap:pretty}button,input,textarea,select{font:inherit}button,input:not([type=range]),textarea,select{border:2px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);min-height:48px;padding:8px 14px}button:hover,input:not([type=range]):hover,select:hover,textarea:hover{background:var(--background)}button:active{background:var(--surface-deep);transform:translateY(2px)}:focus-visible{outline:3px solid currentColor;outline-offset:3px}.primary{background:var(--accent);color:white;border-color:transparent}.primary:focus-visible{outline-color:var(--text)}.primary:hover{background:#771C33}.primary:active{background:#60132A}.primary[aria-disabled=true]{background:#F3DCE3;color:#77263D}button:disabled,input:disabled,select:disabled,textarea:disabled{opacity:.6}.drop{border:2px dashed var(--line);border-radius:12px;background:#F3F9F6}.drop:hover,.drop.drag-over{background:var(--surface-deep)}.drop.drag-over{border-style:solid}input[type=range]{accent-color:var(--text);min-height:44px}.quiet{display:inline-flex;align-items:center;min-height:24px;text-underline-offset:4px}.track{background:var(--surface-deep);border-radius:12px}.field{background:var(--field);color:var(--background)}@media(max-width:750px){h1{font-size:clamp(32px,9.3vw,44px)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "vocal-separation"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap"],
+  "ogImage": "/images/listening-room.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "产品",
+    "links": [
+      {
+        "label": "人声分离",
+        "href": "/"
+      },
+      {
+        "label": "定价",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "了解",
+    "links": [
+      {
+        "label": "关于",
+        "href": "/about/"
+      },
+      {
+        "label": "联系",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "条款",
+    "links": [
+      {
+        "label": "隐私说明",
+        "href": "/privacy/"
+      },
+      {
+        "label": "服务条款",
+        "href": "/terms/"
+      },
+      {
+        "label": "退款政策",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "本站与文中提到的其他服务各自独立运营。"
+}

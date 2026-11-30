@@ -1,0 +1,245 @@
+{
+  "title": "人声分离价格｜本机免费与云端订阅",
+  "description": "查看人声分离价格，比较本机免费、练唱版和长曲版，了解月付、年付和首月优惠。",
+  "h1": "人声分离定价",
+  "heroText": "偶尔拆歌可选本机免费。常备练唱曲目或经常处理长录音，可按使用频率选云端订阅。",
+  "ctas": [
+    {
+      "label": "免费分离一首歌",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "订阅练唱版（月付）",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "practice-monthly",
+      "provider": "stripe"
+    },
+    {
+      "label": "订阅练唱版（年付）",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "practice-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "订阅长曲版（月付）",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "long-monthly",
+      "provider": "stripe"
+    },
+    {
+      "label": "订阅长曲版（年付）",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "long-annual",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "选择方案",
+      "body": "标价以美元计。两档年付均比常规月付省约 17%。",
+      "items": [
+        {
+          "title": "本机免费",
+          "body": "$0。"
+        },
+        {
+          "title": "练唱版",
+          "body": "$4 首月，~~$8／月~~。新客户首次购买首月 4 美元，之后每月 8 美元；每人仅一次。"
+        },
+        {
+          "title": "练唱版",
+          "body": "约 $6.67／月。每年一次扣款 $80。"
+        },
+        {
+          "title": "长曲版",
+          "body": "$16／月。"
+        },
+        {
+          "title": "长曲版",
+          "body": "月均约 $13.33，实付 $160／年。"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "方案对比",
+      "body": "同一付费方案的月度权益不因账期改变。",
+      "table": {
+        "caption": "方案权益",
+        "columns": [
+          "选择依据",
+          "本机免费",
+          "练唱版",
+          "长曲版"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "处理位置",
+              "本机处理",
+              "歌曲发送到本站服务器",
+              "歌曲发送到本站服务器"
+            ],
+            "recordKey": "处理位置",
+            "observedAt": "2026-11-29T14:07:49.650Z"
+          },
+          {
+            "cells": [
+              "开始使用",
+              "无需登录，不计次数",
+              "购买时登录",
+              "购买时登录"
+            ],
+            "recordKey": "开始使用",
+            "observedAt": "2026-11-29T14:07:49.650Z"
+          },
+          {
+            "cells": [
+              "每月云端音频额度",
+              "无免费云端分钟",
+              "100 分钟",
+              "200 分钟"
+            ],
+            "recordKey": "每月云端音频额度",
+            "observedAt": "2026-11-29T14:07:49.650Z"
+          }
+        ],
+        "lastCheckedAt": "2026-11-29T14:07:49.650Z"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "账单与额度问答",
+      "body": "付款前可核对实扣金额。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "扣款金额有误怎么办？",
+      "answer": "请准备订单号和扣款金额，通过[联系表单核对账单](/contact/)。"
+    },
+    {
+      "question": "怎么停止续订？",
+      "answer": "请在下次扣款前办理取消，具体规则见[订阅与取消条款](/terms/)。"
+    },
+    {
+      "question": "已支付的订单可以退款吗？",
+      "answer": "能否退款取决于订单是否符合[退款条件](/refund/)。"
+    },
+    {
+      "question": "本月的云端额度用完怎么办？",
+      "answer": "当前方案本月的云端音频额度已用完，不能继续用它发起云端任务。你可以回到首页免费分离歌曲。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "人声分离",
+        "description": "从整首歌曲分离出人声和伴奏。",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "本机免费",
+            "priceCurrency": "USD",
+            "price": "0",
+            "url": "https://site.example/pricing/"
+          },
+          {
+            "@type": "Offer",
+            "name": "练唱版（月付）",
+            "priceCurrency": "USD",
+            "price": "8",
+            "url": "https://site.example/pricing/"
+          },
+          {
+            "@type": "Offer",
+            "name": "练唱版（年付）",
+            "priceCurrency": "USD",
+            "price": "80",
+            "url": "https://site.example/pricing/"
+          },
+          {
+            "@type": "Offer",
+            "name": "长曲版（月付）",
+            "priceCurrency": "USD",
+            "price": "16",
+            "url": "https://site.example/pricing/"
+          },
+          {
+            "@type": "Offer",
+            "name": "长曲版（年付）",
+            "priceCurrency": "USD",
+            "price": "160",
+            "url": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "人声分离",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "定价",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "扣款金额有误怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请准备订单号和扣款金额，通过联系表单核对账单。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "怎么停止续订？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请在下次扣款前办理取消，具体规则见订阅与取消条款。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "已支付的订单可以退款吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "能否退款取决于订单是否符合退款条件。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "本月的云端额度用完怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "当前方案本月的云端音频额度已用完，不能继续用它发起云端任务。你可以回到首页免费分离歌曲。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

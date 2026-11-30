@@ -1,0 +1,16 @@
+{
+  "name": "人声分离",
+  "short_name": "人声分离",
+  "description": "选择一首歌曲，在设备上分离出人声和伴奏，分别试听和保存完整音轨。本机免费使用，无需登录，不上传歌曲。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e8f3ee",
+  "theme_color": "#e8f3ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

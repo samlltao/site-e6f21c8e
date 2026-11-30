@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-29T19:39:36.055Z",
+  "assets": {
+    "/images/file-check.png": {
+      "path": "/images/file-check.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A seated person holds a smartphone displaying music playlists and cover art. Black over-ear headphones rest across their lap.",
+      "subjectTags": [
+        "smartphone",
+        "music app",
+        "playlists",
+        "headphones",
+        "cover art"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "063ac3d3cf666f6ac456974786c1d213"
+    },
+    "/images/listening-room.png": {
+      "path": "/images/listening-room.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A man in an orange knit cap and headphones adjusts a microphone stand and pop filter. His reflection appears in the studio glass at right.",
+      "subjectTags": [
+        "recording studio",
+        "singer",
+        "headphones",
+        "microphone",
+        "pop filter",
+        "reflection"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 94,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "a1eacf93fb23180c0d05a8fb80e34a00"
+    },
+    "/images/recording-listenback.png": {
+      "path": "/images/recording-listenback.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "黑色包耳式耳机挂在带圆孔的金属谱架上，背景虚化。",
+      "subjectTags": [
+        "headphones",
+        "music stand",
+        "audio gear",
+        "close-up"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "1028cacbf461676d79fe7cc4976bc8cb"
+    },
+    "/images/rehearsal-notes.png": {
+      "path": "/images/rehearsal-notes.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "一只手握着红色铅笔，笔尖指向谱架上摊开的五线谱中的一处音符。",
+      "subjectTags": [
+        "sheet music",
+        "notation",
+        "pencil",
+        "hand",
+        "music stand"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "1cc34df39d4dec74d25501f3f09a07c1"
+    },
+    "/images/rehearsal-output.png": {
+      "path": "/images/rehearsal-output.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A close side view shows a woman singing into a handheld microphone against a blurred indoor background.",
+      "subjectTags": [
+        "singer",
+        "microphone",
+        "rehearsal",
+        "portrait"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 89,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "fbb54d026f8f945d0a7d4bbbf9c52be1"
+    },
+    "/images/track-listening.png": {
+      "path": "/images/track-listening.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A hand holds a black audio recorder with crossed microphones and an attached cable. Trees and dry grass are blurred in the background.",
+      "subjectTags": [
+        "audio recorder",
+        "microphones",
+        "field recording",
+        "outdoors",
+        "handheld"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "some",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "89f046e91599fedcad06fd2a18498e3f"
+    },
+    "/images/weekly-rehearsal.png": {
+      "path": "/images/weekly-rehearsal.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "歌手闭眼手持麦克风演唱，左侧的贝斯手和右侧的鼓手都戴着耳机。",
+      "subjectTags": [
+        "band",
+        "rehearsal",
+        "singer",
+        "microphone",
+        "bass",
+        "drums"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 87,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T19:39:36.055Z",
+      "sourceEtag": "e5ffad4776d0ab94527948957441c83e"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-29T19:39:36.055Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "title": "关于人声分离｜处理方法与对齐样例",
+  "description": "了解歌曲怎样分成人声和伴奏、两条音轨如何对齐，以及谁运营人声分离。",
+  "h1": "关于人声分离",
+  "heroText": "练唱时想听清一句唱词，做音频剪辑时想单独用伴奏？这个工具帮你从手头的歌曲里取出需要的声音。",
+  "ctas": [
+    {
+      "label": "分离歌曲并试听",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "method",
+      "title": "怎样分开",
+      "body": "免费分离在你设备上的浏览器内运行。使用云端处理时，歌曲文件会发送到本站服务器。",
+      "steps": [
+        {
+          "title": "读取整首歌",
+          "body": "工具读取设备上浏览器能解码的歌曲文件，例如 MP3。"
+        },
+        {
+          "title": "分开歌声与伴奏",
+          "body": "工具从混合录音里估计歌声和其余声音，得到人声音轨和去人声的伴奏音轨。两条都能单独试听，也能下载完整的 WAV 文件。"
+        }
+      ]
+    },
+    {
+      "id": "alignment-example",
+      "title": "对齐样例",
+      "body": "假设第一句歌词在原歌第 12 秒开始，分轨后仍在同一位置。两条音轨一样长，剪辑时把它们放在同一起点即可对应原曲的时间。"
+    },
+    {
+      "id": "scope",
+      "title": "处理范围",
+      "body": "分离结果只有两轨，无法单独导出鼓、贝斯等乐器。"
+    },
+    {
+      "id": "operator",
+      "title": "谁在运营",
+      "body": "这是一个由站主运营的独立站点。对分离结果或处理方式有疑问，可通过[联系表单](/contact/)留言。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "人声分离",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "关于",
+            "item": "https://site.example/about/"
+          }
+        ]
+      }
+    ]
+  }
+}

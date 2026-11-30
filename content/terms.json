@@ -1,0 +1,51 @@
+{
+  "title": "人声分离服务条款｜音频使用与订阅",
+  "description": "查看人声分离服务条款，了解处理歌曲需要哪些权限、付费文件发往哪里，以及购买前要核对什么。",
+  "h1": "人声分离服务条款",
+  "heroText": "人声分离由站主独立运营。本条款适用于使用分离工具和购买订阅。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "song-rights",
+      "title": "歌曲使用权",
+      "body": "请只处理你有权使用的歌曲。试听后若要将音轨用于音频剪辑并对外发布，请确认音乐作品和录音的使用权限都涵盖该用途；购买订阅不会取得这些权利。"
+    },
+    {
+      "id": "cloud-processing",
+      "title": "付费文件传输",
+      "body": "付费分钟仅随付费方案提供。使用云端处理时，歌曲文件会发送到本站服务器，详见[隐私说明](/privacy/)。"
+    },
+    {
+      "id": "subscription",
+      "title": "订阅与付款",
+      "body": "付款前，请核对[订阅方案与计费周期](/pricing/)及付款页面显示的金额。已付款项如何申请核查，见[退款政策](/refund/)。"
+    },
+    {
+      "id": "rights-requests",
+      "title": "权利问题",
+      "body": "如需报告未经授权使用的录音，请通过[联系表单](/contact/)说明涉及哪段录音、如何被使用，并附上能说明你有权提出请求的资料。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "人声分离",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "服务条款",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      }
+    ]
+  }
+}
