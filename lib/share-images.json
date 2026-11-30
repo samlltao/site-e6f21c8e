@@ -1,1 +1,8 @@
-{}
+{
+  "/images/listening-room.png": {
+    "src": "/images/derived/share/listening-room.194d799a.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "194d799a32245d0ede66d2d8f7236299de7d565ac8cd1ec4b2e002b38e6814b1"
+  }
+}

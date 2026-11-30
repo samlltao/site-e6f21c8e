@@ -1,0 +1,13 @@
+import { InlineCopy } from './InlineCopy';
+import type {NativeRouteProps} from './registry';
+import {SiteHeader,SiteFooter} from '@/components/site/SiteChrome';
+
+function PageShell({route,content,config,kind}:{route:NativeRouteProps['route'];content:NativeRouteProps['content'];config:NativeRouteProps['config'];kind:string}){
+ return <><SiteHeader config={config} path={route.path}/><main id="main-content" className={`inner-page ${kind}`}><header className="inner-heading container"><h1>{content.h1}</h1><p className="lead"><InlineCopy text={content.heroText}/></p></header><div className="inner-body container">{content.sections.map((section,i)=><section key={section.id} id={section.id} className={`inner-section ${i===0?'opening':''}`}><div className="section-marker" aria-hidden="true">{String(i+1)}</div><div><h2>{section.title}</h2><p><InlineCopy text={section.body}/></p>{section.steps?.length?<ol>{section.steps.map(x=><li key={x.title}><h3>{x.title}</h3><p><InlineCopy text={x.body}/></p></li>)}</ol>:null}{section.items?.map(x=><article key={x.title}><h3>{x.title}</h3><p><InlineCopy text={x.body}/></p></article>)}{section.table?<div className="table-scroll"><table><caption>{section.table.caption}</caption><thead><tr>{section.table.columns.map(x=><th key={x}>{x}</th>)}</tr></thead><tbody>{section.table.rows.map((r,i)=><tr key={i}>{r.cells.map((v,j)=><td key={j}><InlineCopy text={v}/></td>)}</tr>)}</tbody></table></div>:null}</div></section>)}{content.faq?.length?<section className="faq"><h2>常见问题</h2>{content.faq.map(x=><details key={x.question}><summary>{x.question}</summary><p><InlineCopy text={x.answer}/></p></details>)}</section>:null}{kind==='contact-page'?<section className="contact-card"><h2>发送留言</h2><form data-shipsite-contact><label>回复邮箱<input type="email" name="email" required /></label><label>留言<textarea name="message" required rows={5}/></label><button type="submit">发送留言</button><p data-shipsite-status role="status" aria-live="polite"/></form></section>:null}<a className="quiet" href="/">返回人声分离工具</a></div></main><SiteFooter config={config}/></>;
+}
+export function PricingPage(p:NativeRouteProps){return <PageShell {...p} kind="pricing-page"/>}
+export function AboutPage(p:NativeRouteProps){return <PageShell {...p} kind="about-page"/>}
+export function ContactPage(p:NativeRouteProps){return <PageShell {...p} kind="contact-page"/>}
+export function PrivacyPage(p:NativeRouteProps){return <PageShell {...p} kind="privacy-page"/>}
+export function TermsPage(p:NativeRouteProps){return <PageShell {...p} kind="terms-page"/>}
+export function RefundPage(p:NativeRouteProps){return <PageShell {...p} kind="refund-page"/>}

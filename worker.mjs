@@ -1,3 +1,4 @@
+import { storeContact } from "./backend/contact.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -114,6 +115,20 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const url = new URL(request.url);
+    if (url.pathname.startsWith("/api/")) {
+      const json = (body, status=200, extra={}) => new Response(JSON.stringify(body), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store",...extra}});
+      const method=request.method.toUpperCase();
+      if (url.pathname === "/api/auth/me" && method === "GET") return json({authenticated:false,account:null});
+      if (url.pathname === "/api/pay/plan" && method === "GET") return json({tier:"free",cloud_minutes:0,max_file_seconds:0,max_file_bytes:0,max_concurrent:0,used_seconds:0,reserved_seconds:0,remaining_seconds:0,resets_at:null,renewal:null});
+      if (url.pathname === "/api/cloud/allowance" && method === "GET") return json({error:"sign_in_required"},401);
+      if (url.pathname === "/api/auth/google/start" || url.pathname === "/api/auth/google/callback") return json({error:"google_not_connected"},503);
+      if (url.pathname.startsWith("/api/pay/")) return json({error:"payments_not_connected"},503);
+      if (url.pathname === "/api/_site/contact" && method === "POST") return storeContact(request,env,url,json);
+      if (url.pathname.startsWith("/api/cloud/input/")) return method === "HEAD" ? new Response(null,{status:404}) : json({error:"input_not_available"},404);
+      if (url.pathname.startsWith("/api/cloud/jobs/")) return json({error:"job_not_found"},404);
+      return json({error:"not_found"},404);
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

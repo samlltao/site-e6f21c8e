@@ -25,6 +25,10 @@ SHIPSITE_ENVIRONMENT = "production"
 [env.preview]
 name = "shipsite-site-prj-65659924-ece-site-e6f21c8e-preview"
 workers_dev = true
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "shipsite-site-db-preview"
+database_id = "e1a18015-78df-4b5f-9002-3a1615c39236"
 
 [env.preview.assets]
 directory = "dist"
@@ -45,6 +49,10 @@ SHIPSITE_ENVIRONMENT = "preview"
 [env.production]
 name = "shipsite-site-prj-65659924-ece-site-e6f21c8e"
 workers_dev = true
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "shipsite-site-db-production"
+database_id = "58d12cfd-676e-4135-9fa2-f9e980075854"
 
 [env.production.assets]
 directory = "dist"
