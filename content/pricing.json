@@ -10,36 +10,24 @@
       "primary": false
     },
     {
-      "label": "订阅练唱版（月付）",
+      "label": "练唱版（月付）· 即将开放",
       "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "practice-monthly",
-      "provider": "stripe"
+      "primary": false
     },
     {
-      "label": "订阅练唱版（年付）",
+      "label": "练唱版（年付）· 即将开放",
       "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "practice-annual",
-      "provider": "stripe"
+      "primary": false
     },
     {
-      "label": "订阅长曲版（月付）",
+      "label": "长曲版（月付）· 即将开放",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "long-monthly",
-      "provider": "stripe"
+      "primary": false
     },
     {
-      "label": "订阅长曲版（年付）",
+      "label": "长曲版（年付）· 即将开放",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "long-annual",
-      "provider": "stripe"
+      "primary": false
     }
   ],
   "sections": [
