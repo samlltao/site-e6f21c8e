@@ -1,4 +1,8 @@
 import { storeContact } from "./backend/contact.mjs";
+import { authRoute } from "./backend/account.mjs";
+import { planRoute } from "./backend/entitlements.mjs";
+import { payRoute, portalRoute } from "./backend/billing.mjs";
+import { cloudRoute } from "./backend/cloud.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -119,14 +123,13 @@ export default {
     if (url.pathname.startsWith("/api/")) {
       const json = (body, status=200, extra={}) => new Response(JSON.stringify(body), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store",...extra}});
       const method=request.method.toUpperCase();
-      if (url.pathname === "/api/auth/me" && method === "GET") return json({authenticated:false,account:null});
-      if (url.pathname === "/api/pay/plan" && method === "GET") return json({tier:"free",cloud_minutes:0,max_file_seconds:0,max_file_bytes:0,max_concurrent:0,used_seconds:0,reserved_seconds:0,remaining_seconds:0,resets_at:null,renewal:null});
-      if (url.pathname === "/api/cloud/allowance" && method === "GET") return json({error:"sign_in_required"},401);
-      if (url.pathname === "/api/auth/google/start" || url.pathname === "/api/auth/google/callback") return json({error:"google_not_connected"},503);
-      if (url.pathname.startsWith("/api/pay/")) return json({error:"payments_not_connected"},503);
+      if (url.pathname.startsWith("/api/auth/")) return authRoute(request,env,url,json);
+      const publicSales = String(env.PUBLIC_SALES ?? "false").toLowerCase() === "true";
+      if (url.pathname === "/api/pay/plan" && method === "GET") return planRoute(request,env,url,json,publicSales);
+      if (url.pathname === "/api/pay/portal" && (method === "GET" || method === "HEAD")) return portalRoute(request,env,url,json);
+      if (url.pathname.startsWith("/api/pay/")) return payRoute(request,env,url,json,publicSales,method);
       if (url.pathname === "/api/_site/contact" && method === "POST") return storeContact(request,env,url,json);
-      if (url.pathname.startsWith("/api/cloud/input/")) return method === "HEAD" ? new Response(null,{status:404}) : json({error:"input_not_available"},404);
-      if (url.pathname.startsWith("/api/cloud/jobs/")) return json({error:"job_not_found"},404);
+      if (url.pathname.startsWith("/api/cloud/")) return cloudRoute(request,env,url,json);
       return json({error:"not_found"},404);
     }
     const response = await env.ASSETS.fetch(request);

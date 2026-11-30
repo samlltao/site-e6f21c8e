@@ -43,6 +43,9 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.preview.vars]
+PUBLIC_SALES = "false"
+REPLICATE_MODEL_NAME = "htdemucs"
+REPLICATE_MODEL_VERSION = "25a173108cff36ef9f80f854c162d01df9e6528be175794b81158fa03836d953"
 NEXT_PUBLIC_SITE_URL = "https://prj-65659924-ece-site-e6f21c8e.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
@@ -67,5 +70,24 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
+PUBLIC_SALES = "false"
+REPLICATE_MODEL_NAME = "htdemucs"
+REPLICATE_MODEL_VERSION = "25a173108cff36ef9f80f854c162d01df9e6528be175794b81158fa03836d953"
 NEXT_PUBLIC_SITE_URL = "https://prj-65659924-ece-site-e6f21c8e.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.r2_buckets]]
+binding = "AUDIO"
+bucket_name = "shipsite-site-audio-preview"
+
+[[env.preview.r2_buckets]]
+binding = "SEPARATION"
+bucket_name = "shipsite-site-separation-preview"
+
+[[env.production.r2_buckets]]
+binding = "AUDIO"
+bucket_name = "shipsite-site-audio-production"
+
+[[env.production.r2_buckets]]
+binding = "SEPARATION"
+bucket_name = "shipsite-site-separation-production"
